@@ -1,6 +1,6 @@
 # Flight Booking Simulator
 
-A console-based application developed in **Java** that simulates a flight reservation system. The project manages flights, passenger records, and bookings using Object-Oriented Programming (OOP) principles.
+A console-based application developed in Java that simulates a flight reservation system. The project manages flights, passenger records, and bookings using Object-Oriented Programming (OOP) principles.
 
 ## System Requirements
 
@@ -35,3 +35,8 @@ To run the program, use de following comand.
 ```Powershell
 java -cp out Main
 ```
+
+## Note on this fork
+This repository is a fork managed by me as a **project collaborator**. I am responsible for implementing a clean up of the project and also translating the README to English.
+
+> **Main Project:** [https://github.com/Emirq00/ProyectoFinalPOO.git](https://github.com/Emirq00/ProyectoFinalPOO.git)
